@@ -1,0 +1,9 @@
+<svg version="1.2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 9" width="16" height="9">
+	<title>accordion-bottom-svg</title>
+	<defs>
+		<image width="16" height="9" id="img1" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAJCAMAAAAM9FwAAAAAAXNSR0IB2cksfwAAAFFQTFRFw8HC/v/+//////7/S0pKhoaG///+//7+/v//SkpKh4WG/f//hYaGSUtJhoaHhoSFSUpKSUlK/f/+iIaGSkpJhIaFSkpLhoWGSktJTEpK///9ccR9oAAAABt0Uk5T/wAAAP//AAAA//8A////////AP////////8AZ1fpvQAAAF9JREFUeJwtTQkSgCAIpE1Msuw+///QVo2BGdgLkQal2n/EqQe6ggUEdeKtRywc0cFaAcYET5Y9GS00mNYQnXlI3pe0Etj2SKUwANipOU4fUBXZdeld30s+qbKHRHyBD8dnAwwRxq0kAAAAAElFTkSuQmCC"/>
+	</defs>
+	<style>
+	</style>
+	<use id="img1" href="#img1" transform="matrix(1,0,0,-1,0,9)"/>
+</svg>

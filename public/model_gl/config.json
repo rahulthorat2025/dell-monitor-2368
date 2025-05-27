@@ -1,0 +1,275 @@
+{
+    "configurations": [],
+    "displaylayers": [ "DynamicShadow", "GP_ON_OFF", "Height_DIM", "Pivot_DIM", "Quick_Access_Port", "Ref_ON_OFF", "Screen_For_Video", "Stand_ON_OFF", "Stand_mat_Switch", "Swivel_DIM", "Tilt_DIM", "WebXR_Mat_Swap", "ar_bbox_exclude", "ar_view_exclude", "ar_view_include" ],
+    "positions": {
+        "Render_Cam_F01_F": {
+            "doffocusdist": 5.000000,
+            "fovy": 12.069800,
+            "pos": [ 0.000036, -0.001744, 0.000000, 21.759964, 368.468658 ],
+            "target": [ 0.0, 0.0, 0.0 ],
+            "time": 1000
+        },
+        "Render_Cam_F01_FL": {
+            "doffocusdist": 5.000000,
+            "fovy": 17.413200,
+            "pos": [ 0.453772, -0.000007, -1.847099, 20.903442, 257.377136 ],
+            "target": [ 0.0, 0.0, 0.0 ],
+            "time": 1000
+        },
+        "Render_Cam_F01_FL_Mob": {
+            "doffocusdist": 5.000000,
+            "fovy": 17.413200,
+            "pos": [ 6.736998, 0.000014, 1.337677, 27.456755, 333.197235 ],
+            "target": [ 0.0, 0.0, 0.0 ],
+            "time": 1000
+        },
+        "Render_Cam_F01_FR": {
+            "doffocusdist": 5.000000,
+            "fovy": 17.413200,
+            "pos": [ 5.829422, -0.000005, -1.000603, 24.867840, 250.954468 ],
+            "target": [ 0.0, 0.0, 0.0 ],
+            "time": 1000
+        },
+        "Render_Cam_F01_FR_Mob": {
+            "doffocusdist": 5.000000,
+            "fovy": 17.413200,
+            "pos": [ 5.829402, -0.000015, -1.337677, 27.456755, 333.197235 ],
+            "target": [ 0.0, 0.0, 0.0 ],
+            "time": 1000
+        },
+        "Render_Cam_F01_F_Mob": {
+            "doffocusdist": 5.000000,
+            "fovy": 12.069800,
+            "pos": [ 6.283186, -0.001749, 0.000000, 28.370476, 606.418457 ],
+            "target": [ 0.0, 0.0, 0.0 ],
+            "time": 1000
+        },
+        "Render_Cam_F01_Pivot": {
+            "doffocusdist": 5.000000,
+            "fovy": 22.273500,
+            "pos": [ -0.000018, 0.000031, -2.477700, 35.114574, 274.582001 ],
+            "target": [ 0.0, 0.0, 0.0 ],
+            "time": 1000
+        },
+        "Render_Cam_F01_Pivot_Mob": {
+            "doffocusdist": 5.000000,
+            "fovy": 22.273500,
+            "pos": [ 6.283177, -0.000009, -2.477710, 24.812889, 318.141998 ],
+            "target": [ 0.0, 0.0, 0.0 ],
+            "time": 1000
+        },
+        "Render_Cam_F01_Port": {
+            "doffocusdist": 5.000000,
+            "fovy": 23.125299,
+            "pos": [ 3.141795, -1.270637, -0.005601, -1.747256, 61.422108 ],
+            "target": [ 0.0, 0.0, 0.0 ],
+            "time": 1000
+        },
+        "Render_Cam_F01_Port_Mob": {
+            "doffocusdist": 5.000000,
+            "fovy": 23.125299,
+            "pos": [ 3.141770, -1.270627, -0.006518, 2.073799, 65.183990 ],
+            "target": [ 0.0, 0.0, 0.0 ],
+            "time": 1000
+        },
+        "Render_Cam_F01_Port_Mob_Zoomout": {
+            "doffocusdist": 5.000000,
+            "fovy": 23.125299,
+            "pos": [ 3.141799, -1.270572, -0.006607, 2.073891, 189.911743 ],
+            "target": [ 0.0, 0.0, 0.0 ],
+            "time": 1000
+        },
+        "Render_Cam_F01_Port_Zoomout": {
+            "doffocusdist": 5.000000,
+            "fovy": 23.125299,
+            "pos": [ 3.141862, -1.270624, -0.008561, 3.119373, 134.229614 ],
+            "target": [ 0.0, 0.0, 0.0 ],
+            "time": 1000
+        },
+        "Render_Cam_F01_Rear_Hight": {
+            "doffocusdist": 5.000000,
+            "fovy": 12.069800,
+            "pos": [ 3.141603, -0.001755, -0.229494, 25.520058, 423.755188 ],
+            "target": [ 0.0, 0.0, 0.0 ],
+            "time": 1000
+        },
+        "Render_Cam_F01_Rear_Hight_Mob": {
+            "doffocusdist": 5.000000,
+            "fovy": 12.069800,
+            "pos": [ 3.141614, -0.001734, -0.229484, 25.520069, 544.758362 ],
+            "target": [ 0.0, 0.0, 0.0 ],
+            "time": 1000
+        },
+        "Render_Cam_F01_Top": {
+            "doffocusdist": 5.000000,
+            "fovy": 12.069800,
+            "pos": [ 3.141797, 1.483554, -0.617760, 3.283043, 356.210388 ],
+            "target": [ 0.0, 0.0, 0.0 ],
+            "time": 1000
+        },
+        "Render_Cam_F01_Top_Down": {
+            "doffocusdist": 5.000000,
+            "fovy": 12.068000,
+            "pos": [ 0.000002, 1.527116, 0.000000, -1.561541, 204.928162 ],
+            "target": [ 0.0, 0.0, 0.0 ],
+            "time": 1000
+        },
+        "Render_Cam_F01_Top_Down_Zoomout": {
+            "doffocusdist": 5.000000,
+            "fovy": 12.069800,
+            "pos": [ 0.000005, 1.527131, 0.449867, -0.223832, 324.389526 ],
+            "target": [ 0.0, 0.0, 0.0 ],
+            "time": 1000
+        },
+        "Render_Cam_F01_Top_Mob": {
+            "doffocusdist": 5.000000,
+            "fovy": 12.069800,
+            "pos": [ 3.141199, 1.483526, -0.617758, 3.283028, 676.932861 ],
+            "target": [ 0.0, 0.0, 0.0 ],
+            "time": 1000
+        },
+        "Render_Cam_F01_Top_Zoomout": {
+            "doffocusdist": 5.000000,
+            "fovy": 12.069800,
+            "pos": [ 3.141581, 1.483501, -0.617757, 3.282978, 746.866943 ],
+            "target": [ 0.0, 0.0, 0.0 ],
+            "time": 1000
+        },
+        "Render_Cam_F05_L": {
+            "doffocusdist": 5.000000,
+            "fovy": 14.265300,
+            "pos": [ 1.577843, -0.028372, -2.419227, 24.258078, 344.124237 ],
+            "target": [ 0.0, 0.0, 0.0 ],
+            "time": 1000
+        },
+        "Render_Cam_F05_L_Mob": {
+            "doffocusdist": 5.000000,
+            "fovy": 14.265300,
+            "pos": [ 7.861023, -0.028384, -2.871385, 24.512415, 480.935181 ],
+            "target": [ 0.0, 0.0, 0.0 ],
+            "time": 1000
+        },
+        "Render_Cam_F05_R": {
+            "doffocusdist": 5.000000,
+            "fovy": 14.265300,
+            "pos": [ 4.705408, -0.028361, 2.419448, 24.258041, 344.124237 ],
+            "target": [ 0.0, 0.0, 0.0 ],
+            "time": 1000
+        },
+        "Render_Cam_F05_R_Mob": {
+            "doffocusdist": 5.000000,
+            "fovy": 14.265300,
+            "pos": [ 4.705368, -0.028332, 2.419947, 32.864334, 548.045288 ],
+            "target": [ 0.0, 0.0, 0.0 ],
+            "time": 1000
+        },
+        "Render_Cam_F05_Rear": {
+            "doffocusdist": 5.000000,
+            "fovy": 12.069800,
+            "pos": [ 3.141604, -0.001752, 0.000000, 21.759886, 368.468658 ],
+            "target": [ 0.0, 0.0, 0.0 ],
+            "time": 1000
+        },
+        "Render_Cam_F05_Rear_Mob": {
+            "doffocusdist": 5.000000,
+            "fovy": 12.069800,
+            "pos": [ 3.141617, -0.001757, 0.000000, 27.051458, 602.638733 ],
+            "target": [ 0.0, 0.0, 0.0 ],
+            "time": 1000
+        },
+        "Render_Cam_F05_Rear_Zoomin": {
+            "doffocusdist": 5.000000,
+            "fovy": 12.069800,
+            "pos": [ 3.141591, 0.000030, -27.672199, 14.009989, 267.588989 ],
+            "target": [ 0.0, 0.0, 0.0 ],
+            "time": 1000
+        },
+        "Render_Cam_F05_Rear_Zoomin_Mob": {
+            "doffocusdist": 5.000000,
+            "fovy": 12.069800,
+            "pos": [ 3.141566, 0.000020, -27.050200, 14.009987, 313.125000 ],
+            "target": [ 0.0, 0.0, 0.0 ],
+            "time": 1000
+        },
+        "Render_Cam_F10_Front_Port": {
+            "doffocusdist": 5.000000,
+            "fovy": 12.069800,
+            "pos": [ -0.000018, 0.034890, -21.366600, 10.334848, 61.672756 ],
+            "target": [ 0.0, 0.0, 0.0 ],
+            "time": 1000
+        },
+        "Render_Cam_F10_Front_Port.001": {
+            "doffocusdist": 5.000000,
+            "fovy": 14.265300,
+            "pos": [ 0.120770, 0.083790, -22.697683, 9.519636, 25.961912 ],
+            "target": [ 0.0, 0.0, 0.0 ],
+            "time": 1000
+        },
+        "Render_Cam_F10_Front_Port_Mob": {
+            "doffocusdist": 5.000000,
+            "fovy": 12.069800,
+            "pos": [ 0.000022, 0.034872, -21.785299, 11.172187, 78.331223 ],
+            "target": [ 0.0, 0.0, 0.0 ],
+            "time": 1000
+        },
+        "Render_Cam_F10_Front_Port_Zoomout": {
+            "doffocusdist": 5.000000,
+            "fovy": 12.069800,
+            "pos": [ 0.000004, -0.001717, 0.000000, 21.759964, 368.468658 ],
+            "target": [ 0.0, 0.0, 0.0 ],
+            "time": 1000
+        },
+        "Render_Cam_Front_Height_F01": {
+            "doffocusdist": 5.000000,
+            "fovy": 12.069800,
+            "pos": [ 6.283185, -0.001731, 0.000000, 26.060734, 440.039276 ],
+            "target": [ 0.0, 0.0, 0.0 ],
+            "time": 1000
+        },
+        "Render_Cam_Front_Height_F01_Mob": {
+            "doffocusdist": 5.000000,
+            "fovy": 12.069800,
+            "pos": [ 6.283185, -0.001747, -0.000000, 23.988411, 540.358032 ],
+            "target": [ 0.0, 0.0, 0.0 ],
+            "time": 1000
+        },
+        "hmxBack": {
+            "fovy": 17.413200,
+            "pos": [ 3.141572, -0.000008, 0.000000, 0.000000, 216.808731 ],
+            "target": [ 0.0, 0.0, 0.0 ],
+            "time": 0
+        },
+        "hmxFront": {
+            "fovy": 17.413200,
+            "pos": [ 6.283189, 0.000006, 0.000000, 0.000000, 216.808731 ],
+            "target": [ 0.0, 0.0, 0.0 ],
+            "time": 0
+        },
+        "hmxHero": {
+            "fovy": 17.413200,
+            "pos": [ 6.736949, -0.000012, 1.343353, 27.456739, 245.123627 ],
+            "target": [ 0.0, 0.0, 0.0 ],
+            "time": 0
+        },
+        "hmxLeft": {
+            "fovy": 17.413200,
+            "pos": [ 4.712353, -0.000016, 0.000000, 0.000000, 216.808731 ],
+            "target": [ 0.0, 0.0, 0.0 ],
+            "time": 0
+        },
+        "hmxRight": {
+            "fovy": 17.413200,
+            "pos": [ 1.570795, -0.000000, 0.000000, 0.000000, 216.808731 ],
+            "target": [ 0.0, 0.0, 0.0 ],
+            "time": 0
+        },
+        "hmxTop": {
+            "fovy": 17.413200,
+            "pos": [ 3.141563, 1.570808, -0.000000, 0.000000, 216.808731 ],
+            "target": [ 0.0, 0.0, 0.0 ],
+            "time": 0
+        }
+    },
+    "states": [ "DynamicShadow_OFF", "DynamicShadow_ON", "GP_OFF", "GP_ON", "Height_DIM_OFF", "Height_DIM_ON", "Pivot_DIM_OFF", "Pivot_DIM_ON", "Port_Inside", "Port_Outside", "Ref_OFF", "Ref_ON", "Screen_For_Video_OFF", "Screen_For_Video_ON", "Stand_OFF", "Stand_ON", "ALL_VIEW_STND_ON", "REAR_VIEW_STND_ON", "Swivel_DIM_OFF", "Swivel_DIM_ON", "Tilt_DIM_OFF", "Tilt_DIM_ON", "WebXR_OFF", "WebXR_ON", "WebXR_ON_new_test" ],
+    "ver": "v2.0.605"
+}
