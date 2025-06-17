@@ -1,0 +1,26 @@
+{
+  "files": {
+    "main.css": "./static/css/main.86654428.css",
+    "main.js": "./static/js/main.e2115097.js",
+    "static/media/Expand_accordion.png": "./static/media/Expand_accordion.c05ee98c125f25f108e3.png",
+    "index.html": "./index.html",
+    "static/media/additional_feature.svg": "./static/media/additional_feature.946d4d08918b00040566.svg",
+    "static/media/features.svg": "./static/media/features.8cd81426ac8ee60c931f.svg",
+    "static/media/interiorFeatur.svg": "./static/media/interiorFeatur.d5c34c94971bf31ba75d.svg",
+    "static/media/selectProductType-icon_white.svg": "./static/media/selectProductType-icon_white.7c0bd2c98bbf5a5c1937.svg",
+    "static/media/Icon_ AR.svg": "./static/media/Icon_ AR.cc54f16dffa61d1d644e.svg",
+    "static/media/howtouse-icon.svg": "./static/media/howtouse-icon.497a8744f79959583e11.svg",
+    "static/media/monitor.svg": "./static/media/monitor.617ebb4a077dc3bdeaa2.svg",
+    "static/media/zoombutton.svg": "./static/media/zoombutton.9c27d532cd76550aa73e.svg",
+    "static/media/howtouse-icon_white.svg": "./static/media/howtouse-icon_white.bace9155bd47834a1398.svg",
+    "static/media/select-room.svg": "./static/media/select-room.23eb4caa3e8ab5819619.svg",
+    "static/media/chevron-left.svg": "./static/media/chevron-left.536178556e908d698035.svg",
+    "static/media/chevron-right.svg": "./static/media/chevron-right.f419ab67941b1a8c23cf.svg",
+    "main.86654428.css.map": "./static/css/main.86654428.css.map",
+    "main.e2115097.js.map": "./static/js/main.e2115097.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.86654428.css",
+    "static/js/main.e2115097.js"
+  ]
+}

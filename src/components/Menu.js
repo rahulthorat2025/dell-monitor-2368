@@ -4,6 +4,8 @@ import HowToUse from './HowToUse';
 import Howtousenew from './Howtousenew';
 import FooterControl from './FooterControls';
 import ReactDOM from 'react-dom';
+import Hotspots from './Hotspots';
+
 import Features from './Features';
 const Menu = () => {
    const [myJson,setMyJson] = useState([]);
@@ -939,6 +941,7 @@ const langTranslationAlignment = (menuData) => {
       if (window.productType != "colors") {
          window.storeViewID = result['id']
       }
+      window.currID = result['id'];
       window.execute_all(result);
       setMenuActive(result['id'],result['type']);
 
@@ -977,6 +980,7 @@ const langTranslationAlignment = (menuData) => {
 
          expandMenu(`accordion_${result['type']}`);
       }
+      window.currID = result['id'];
       window.execute_all(result);
       setMenuActive(result['id'],result['type']);
       return false;
@@ -1005,7 +1009,7 @@ const langTranslationAlignment = (menuData) => {
       else {
          nextButton = window.checkedButton;
       }
-      window.currID = "reset";
+      // window.currID = "reset";
       let result = buttonArrayObjectList.find(object => object.id === nextButton);
       if (window.checkedButton !== 'onResetMode' || window.checkedButton !== '') {
          if (result !== undefined) {
@@ -1071,7 +1075,18 @@ const langTranslationAlignment = (menuData) => {
    window.addEventListener('resize',CanvasResizeFunction)
    // console.log(menuList,'menulist-----------')
    const { howToUSE,ReduceTransitions,onScreenControls,hovertext,QR,arMob } = { ...uiDataList.ui }
+ let hotspotData = getHotspotInfo(menuList);
+   // console.log(hotspotData,'hotspotData-----------');
+   function getHotspotInfo (obj) {
+      let hotspotObj = {};
+      obj.forEach(mainMenu => {
+         // console.log('getHotspotInfo',mainMenu)
+         // console.log('getHotspotInfo', mainMenu.hasOwnProperty("hotspotInfo"));
+         if(mainMenu.hasOwnProperty("hotspotInfo")) hotspotObj[mainMenu.id] = mainMenu.hotspotInfo;
+      });
 
+      return hotspotObj;
+   }
    return (
       <>
          <div className='leftMenuWrapper' id='leftMenuWrapper'>
@@ -1124,7 +1139,7 @@ const langTranslationAlignment = (menuData) => {
                </div>
                <div id="menuFooter">
                   {myJson.QRSupport && <div id="qrCode">
-                     <img src='images/qr_code.svg' /> <br />
+                     <img src='images/qrcode.svg' /> <br />
                      <span className='text'>{QR ?? "Scan QR code with your mobile device to view the product in your space"}</span>
                   </div>
                   }
@@ -1150,6 +1165,8 @@ const langTranslationAlignment = (menuData) => {
                </div>
                <button className='expandColapsBtn' onClick={menuExpandCollaps}></button>
             </div>
+                        <Hotspots menuList={menuList} handleMenuClick={handleMenuClick} hotspotData={hotspotData}></Hotspots>
+
             <FooterControl data={uiDataList.ui} onPrevious={onPreviousMode} onNext={onNextMode} onReset={onReset} closeHandle={closeHandleMenu} />
          </div>
       </>

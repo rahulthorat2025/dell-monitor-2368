@@ -1,7 +1,7 @@
 <!DOCTYPE Scene>
 <scene v="v2.0.605">
  <version>1</version>
- <!--Created by Studio Infinity Real-Time 3D v2.0.605 from 'D:/kartik/May/26-05/DE 2368 UltraSharp U3225QE/DE 2368/DE_2068_RT_v53.hss'-->
+ <!--Created by Studio Infinity Real-Time 3D v2.0.605 from 'D:/kartik/Jun/04-06/DE 2368 UltraSharp U3225QE/DE 2368/DE_2068_RT_v56.hss'-->
  <viewcamera>
   <dx>0</dx>
   <dy>0</dy>
@@ -52,6 +52,16 @@
  </viewcamera>
  <root>
   <object>
+   <object>
+    <name>bottom_arrow_150mm_mob-0</name>
+    <visible>0</visible>
+    <usematerial>0|85</usematerial>
+    <geometry_file>dimensions_mat_NEW_hd_st_980b933953c6967f6247a55b1d756d87.dat</geometry_file>
+    <localbbox>-47.7468,39.3706,-0.595936,43.2981,61.7352,14.6013</localbbox>
+    <localtexbbox>0,0,1,1</localtexbbox>
+    <localtex2bbox>0,0,1,1</localtex2bbox>
+    <globalbbextent>-2.22434,50.5529,7.00269,45.5224,11.1823,7.59862</globalbbextent>
+   </object>
    <name>root.U3225QE_RT_V01.fbx</name>
    <object>
     <object>
@@ -511,279 +521,6 @@
       <anim>
        <translation>
         <x>0</x>
-        <y>0</y>
-        <z>1e-05</z>
-        <curve>
-         <name>TZ</name>
-         <qualifier>.Z</qualifier>
-         <preInfinity>0</preInfinity>
-         <postInfinity>0</postInfinity>
-         <is2DCurveEvaluation>1</is2DCurveEvaluation>
-         <key>
-          <input>0.0416667</input>
-          <output>0.259029</output>
-          <interpolation>1</interpolation>
-          <inTangentX>0</inTangentX>
-          <inTangentY>0</inTangentY>
-          <outTangentX>0</outTangentX>
-          <outTangentY>0</outTangentY>
-         </key>
-         <key>
-          <input>0.0833333</input>
-          <output>0.270803</output>
-          <interpolation>1</interpolation>
-          <inTangentX>0</inTangentX>
-          <inTangentY>0</inTangentY>
-          <outTangentX>0</outTangentX>
-          <outTangentY>0</outTangentY>
-         </key>
-         <key>
-          <input>0.125</input>
-          <output>0.296707</output>
-          <interpolation>1</interpolation>
-          <inTangentX>0</inTangentX>
-          <inTangentY>0</inTangentY>
-          <outTangentX>0</outTangentX>
-          <outTangentY>0</outTangentY>
-         </key>
-         <key>
-          <input>0.166667</input>
-          <output>0.322611</output>
-          <interpolation>1</interpolation>
-          <inTangentX>0</inTangentX>
-          <inTangentY>0</inTangentY>
-          <outTangentX>0</outTangentX>
-          <outTangentY>0</outTangentY>
-         </key>
-         <key>
-          <input>0.208333</input>
-          <output>0.334386</output>
-          <interpolation>1</interpolation>
-          <inTangentX>0</inTangentX>
-          <inTangentY>0</inTangentY>
-          <outTangentX>0</outTangentX>
-          <outTangentY>0</outTangentY>
-         </key>
-         <key>
-          <input>0.25</input>
-          <output>0.329894</output>
-          <interpolation>1</interpolation>
-          <inTangentX>0</inTangentX>
-          <inTangentY>0</inTangentY>
-          <outTangentX>0</outTangentX>
-          <outTangentY>0</outTangentY>
-         </key>
-         <key>
-          <input>0.291667</input>
-          <output>0.317895</output>
-          <interpolation>1</interpolation>
-          <inTangentX>0</inTangentX>
-          <inTangentY>0</inTangentY>
-          <outTangentX>0</outTangentX>
-          <outTangentY>0</outTangentY>
-         </key>
-         <key>
-          <input>0.333333</input>
-          <output>0.300607</output>
-          <interpolation>1</interpolation>
-          <inTangentX>0</inTangentX>
-          <inTangentY>0</inTangentY>
-          <outTangentX>0</outTangentX>
-          <outTangentY>0</outTangentY>
-         </key>
-         <key>
-          <input>0.375</input>
-          <output>0.280246</output>
-          <interpolation>1</interpolation>
-          <inTangentX>0</inTangentX>
-          <inTangentY>0</inTangentY>
-          <outTangentX>0</outTangentX>
-          <outTangentY>0</outTangentY>
-         </key>
-         <key>
-          <input>0.416667</input>
-          <output>0.259029</output>
-          <interpolation>1</interpolation>
-          <inTangentX>0</inTangentX>
-          <inTangentY>0</inTangentY>
-          <outTangentX>0</outTangentX>
-          <outTangentY>0</outTangentY>
-         </key>
-         <key>
-          <input>0.458333</input>
-          <output>0.23899</output>
-          <interpolation>1</interpolation>
-          <inTangentX>0</inTangentX>
-          <inTangentY>0</inTangentY>
-          <outTangentX>0</outTangentX>
-          <outTangentY>0</outTangentY>
-         </key>
-         <key>
-          <input>0.5</input>
-          <output>0.22144</output>
-          <interpolation>1</interpolation>
-          <inTangentX>0</inTangentX>
-          <inTangentY>0</inTangentY>
-          <outTangentX>0</outTangentX>
-          <outTangentY>0</outTangentY>
-         </key>
-         <key>
-          <input>0.541667</input>
-          <output>0.207507</output>
-          <interpolation>1</interpolation>
-          <inTangentX>0</inTangentX>
-          <inTangentY>0</inTangentY>
-          <outTangentX>0</outTangentX>
-          <outTangentY>0</outTangentY>
-         </key>
-         <key>
-          <input>0.583333</input>
-          <output>0.19832</output>
-          <interpolation>1</interpolation>
-          <inTangentX>0</inTangentX>
-          <inTangentY>0</inTangentY>
-          <outTangentX>0</outTangentX>
-          <outTangentY>0</outTangentY>
-         </key>
-         <key>
-          <input>0.625</input>
-          <output>0.195007</output>
-          <interpolation>1</interpolation>
-          <inTangentX>0</inTangentX>
-          <inTangentY>0</inTangentY>
-          <outTangentX>0</outTangentX>
-          <outTangentY>0</outTangentY>
-         </key>
-         <key>
-          <input>0.666667</input>
-          <output>0.197788</output>
-          <interpolation>1</interpolation>
-          <inTangentX>0</inTangentX>
-          <inTangentY>0</inTangentY>
-          <outTangentX>0</outTangentX>
-          <outTangentY>0</outTangentY>
-         </key>
-         <key>
-          <input>0.708333</input>
-          <output>0.20591</output>
-          <interpolation>1</interpolation>
-          <inTangentX>0</inTangentX>
-          <inTangentY>0</inTangentY>
-          <outTangentX>0</outTangentX>
-          <outTangentY>0</outTangentY>
-         </key>
-         <key>
-          <input>0.75</input>
-          <output>0.219043</output>
-          <interpolation>1</interpolation>
-          <inTangentX>0</inTangentX>
-          <inTangentY>0</inTangentY>
-          <outTangentX>0</outTangentX>
-          <outTangentY>0</outTangentY>
-         </key>
-         <key>
-          <input>0.791667</input>
-          <output>0.23686</output>
-          <interpolation>1</interpolation>
-          <inTangentX>0</inTangentX>
-          <inTangentY>0</inTangentY>
-          <outTangentX>0</outTangentX>
-          <outTangentY>0</outTangentY>
-         </key>
-         <key>
-          <input>0.833333</input>
-          <output>0.259029</output>
-          <interpolation>1</interpolation>
-          <inTangentX>0</inTangentX>
-          <inTangentY>0</inTangentY>
-          <outTangentX>0</outTangentX>
-          <outTangentY>0</outTangentY>
-         </key>
-         <key>
-          <input>0.875</input>
-          <output>0.284436</output>
-          <interpolation>1</interpolation>
-          <inTangentX>0</inTangentX>
-          <inTangentY>0</inTangentY>
-          <outTangentX>0</outTangentX>
-          <outTangentY>0</outTangentY>
-         </key>
-         <key>
-          <input>0.916667</input>
-          <output>0.308825</output>
-          <interpolation>1</interpolation>
-          <inTangentX>0</inTangentX>
-          <inTangentY>0</inTangentY>
-          <outTangentX>0</outTangentX>
-          <outTangentY>0</outTangentY>
-         </key>
-         <key>
-          <input>0.958333</input>
-          <output>0.327155</output>
-          <interpolation>1</interpolation>
-          <inTangentX>0</inTangentX>
-          <inTangentY>0</inTangentY>
-          <outTangentX>0</outTangentX>
-          <outTangentY>0</outTangentY>
-         </key>
-         <key>
-          <input>1</input>
-          <output>0.334386</output>
-          <interpolation>1</interpolation>
-          <inTangentX>0</inTangentX>
-          <inTangentY>0</inTangentY>
-          <outTangentX>0</outTangentX>
-          <outTangentY>0</outTangentY>
-         </key>
-         <key>
-          <input>2</input>
-          <output>0.334386</output>
-          <interpolation>1</interpolation>
-          <inTangentX>0</inTangentX>
-          <inTangentY>0</inTangentY>
-          <outTangentX>0</outTangentX>
-          <outTangentY>0</outTangentY>
-         </key>
-         <key>
-          <input>2.04167</input>
-          <output>0.314849</output>
-          <interpolation>1</interpolation>
-          <inTangentX>0</inTangentX>
-          <inTangentY>0</inTangentY>
-          <outTangentX>0</outTangentX>
-          <outTangentY>0</outTangentY>
-         </key>
-         <key>
-          <input>2.08333</input>
-          <output>0.278566</output>
-          <interpolation>1</interpolation>
-          <inTangentX>0</inTangentX>
-          <inTangentY>0</inTangentY>
-          <outTangentX>0</outTangentX>
-          <outTangentY>0</outTangentY>
-         </key>
-         <key>
-          <input>2.125</input>
-          <output>0.259029</output>
-          <interpolation>1</interpolation>
-          <inTangentX>0</inTangentX>
-          <inTangentY>0</inTangentY>
-          <outTangentX>0</outTangentX>
-          <outTangentY>0</outTangentY>
-         </key>
-         <key>
-          <input>2.5</input>
-          <output>0.259029</output>
-          <interpolation>1</interpolation>
-          <inTangentX>0</inTangentX>
-          <inTangentY>0</inTangentY>
-          <outTangentX>0</outTangentX>
-          <outTangentY>0</outTangentY>
-         </key>
-        </curve>
-       </translation>
-       <translation>
-        <x>0</x>
         <y>1e-05</y>
         <z>0</z>
         <curve>
@@ -1047,6 +784,279 @@
          <key>
           <input>2.5</input>
           <output>0.000230387</output>
+          <interpolation>1</interpolation>
+          <inTangentX>0</inTangentX>
+          <inTangentY>0</inTangentY>
+          <outTangentX>0</outTangentX>
+          <outTangentY>0</outTangentY>
+         </key>
+        </curve>
+       </translation>
+       <translation>
+        <x>0</x>
+        <y>0</y>
+        <z>1e-05</z>
+        <curve>
+         <name>TZ</name>
+         <qualifier>.Z</qualifier>
+         <preInfinity>0</preInfinity>
+         <postInfinity>0</postInfinity>
+         <is2DCurveEvaluation>1</is2DCurveEvaluation>
+         <key>
+          <input>0.0416667</input>
+          <output>0.259029</output>
+          <interpolation>1</interpolation>
+          <inTangentX>0</inTangentX>
+          <inTangentY>0</inTangentY>
+          <outTangentX>0</outTangentX>
+          <outTangentY>0</outTangentY>
+         </key>
+         <key>
+          <input>0.0833333</input>
+          <output>0.270803</output>
+          <interpolation>1</interpolation>
+          <inTangentX>0</inTangentX>
+          <inTangentY>0</inTangentY>
+          <outTangentX>0</outTangentX>
+          <outTangentY>0</outTangentY>
+         </key>
+         <key>
+          <input>0.125</input>
+          <output>0.296707</output>
+          <interpolation>1</interpolation>
+          <inTangentX>0</inTangentX>
+          <inTangentY>0</inTangentY>
+          <outTangentX>0</outTangentX>
+          <outTangentY>0</outTangentY>
+         </key>
+         <key>
+          <input>0.166667</input>
+          <output>0.322611</output>
+          <interpolation>1</interpolation>
+          <inTangentX>0</inTangentX>
+          <inTangentY>0</inTangentY>
+          <outTangentX>0</outTangentX>
+          <outTangentY>0</outTangentY>
+         </key>
+         <key>
+          <input>0.208333</input>
+          <output>0.334386</output>
+          <interpolation>1</interpolation>
+          <inTangentX>0</inTangentX>
+          <inTangentY>0</inTangentY>
+          <outTangentX>0</outTangentX>
+          <outTangentY>0</outTangentY>
+         </key>
+         <key>
+          <input>0.25</input>
+          <output>0.329894</output>
+          <interpolation>1</interpolation>
+          <inTangentX>0</inTangentX>
+          <inTangentY>0</inTangentY>
+          <outTangentX>0</outTangentX>
+          <outTangentY>0</outTangentY>
+         </key>
+         <key>
+          <input>0.291667</input>
+          <output>0.317895</output>
+          <interpolation>1</interpolation>
+          <inTangentX>0</inTangentX>
+          <inTangentY>0</inTangentY>
+          <outTangentX>0</outTangentX>
+          <outTangentY>0</outTangentY>
+         </key>
+         <key>
+          <input>0.333333</input>
+          <output>0.300607</output>
+          <interpolation>1</interpolation>
+          <inTangentX>0</inTangentX>
+          <inTangentY>0</inTangentY>
+          <outTangentX>0</outTangentX>
+          <outTangentY>0</outTangentY>
+         </key>
+         <key>
+          <input>0.375</input>
+          <output>0.280246</output>
+          <interpolation>1</interpolation>
+          <inTangentX>0</inTangentX>
+          <inTangentY>0</inTangentY>
+          <outTangentX>0</outTangentX>
+          <outTangentY>0</outTangentY>
+         </key>
+         <key>
+          <input>0.416667</input>
+          <output>0.259029</output>
+          <interpolation>1</interpolation>
+          <inTangentX>0</inTangentX>
+          <inTangentY>0</inTangentY>
+          <outTangentX>0</outTangentX>
+          <outTangentY>0</outTangentY>
+         </key>
+         <key>
+          <input>0.458333</input>
+          <output>0.23899</output>
+          <interpolation>1</interpolation>
+          <inTangentX>0</inTangentX>
+          <inTangentY>0</inTangentY>
+          <outTangentX>0</outTangentX>
+          <outTangentY>0</outTangentY>
+         </key>
+         <key>
+          <input>0.5</input>
+          <output>0.22144</output>
+          <interpolation>1</interpolation>
+          <inTangentX>0</inTangentX>
+          <inTangentY>0</inTangentY>
+          <outTangentX>0</outTangentX>
+          <outTangentY>0</outTangentY>
+         </key>
+         <key>
+          <input>0.541667</input>
+          <output>0.207507</output>
+          <interpolation>1</interpolation>
+          <inTangentX>0</inTangentX>
+          <inTangentY>0</inTangentY>
+          <outTangentX>0</outTangentX>
+          <outTangentY>0</outTangentY>
+         </key>
+         <key>
+          <input>0.583333</input>
+          <output>0.19832</output>
+          <interpolation>1</interpolation>
+          <inTangentX>0</inTangentX>
+          <inTangentY>0</inTangentY>
+          <outTangentX>0</outTangentX>
+          <outTangentY>0</outTangentY>
+         </key>
+         <key>
+          <input>0.625</input>
+          <output>0.195007</output>
+          <interpolation>1</interpolation>
+          <inTangentX>0</inTangentX>
+          <inTangentY>0</inTangentY>
+          <outTangentX>0</outTangentX>
+          <outTangentY>0</outTangentY>
+         </key>
+         <key>
+          <input>0.666667</input>
+          <output>0.197788</output>
+          <interpolation>1</interpolation>
+          <inTangentX>0</inTangentX>
+          <inTangentY>0</inTangentY>
+          <outTangentX>0</outTangentX>
+          <outTangentY>0</outTangentY>
+         </key>
+         <key>
+          <input>0.708333</input>
+          <output>0.20591</output>
+          <interpolation>1</interpolation>
+          <inTangentX>0</inTangentX>
+          <inTangentY>0</inTangentY>
+          <outTangentX>0</outTangentX>
+          <outTangentY>0</outTangentY>
+         </key>
+         <key>
+          <input>0.75</input>
+          <output>0.219043</output>
+          <interpolation>1</interpolation>
+          <inTangentX>0</inTangentX>
+          <inTangentY>0</inTangentY>
+          <outTangentX>0</outTangentX>
+          <outTangentY>0</outTangentY>
+         </key>
+         <key>
+          <input>0.791667</input>
+          <output>0.23686</output>
+          <interpolation>1</interpolation>
+          <inTangentX>0</inTangentX>
+          <inTangentY>0</inTangentY>
+          <outTangentX>0</outTangentX>
+          <outTangentY>0</outTangentY>
+         </key>
+         <key>
+          <input>0.833333</input>
+          <output>0.259029</output>
+          <interpolation>1</interpolation>
+          <inTangentX>0</inTangentX>
+          <inTangentY>0</inTangentY>
+          <outTangentX>0</outTangentX>
+          <outTangentY>0</outTangentY>
+         </key>
+         <key>
+          <input>0.875</input>
+          <output>0.284436</output>
+          <interpolation>1</interpolation>
+          <inTangentX>0</inTangentX>
+          <inTangentY>0</inTangentY>
+          <outTangentX>0</outTangentX>
+          <outTangentY>0</outTangentY>
+         </key>
+         <key>
+          <input>0.916667</input>
+          <output>0.308825</output>
+          <interpolation>1</interpolation>
+          <inTangentX>0</inTangentX>
+          <inTangentY>0</inTangentY>
+          <outTangentX>0</outTangentX>
+          <outTangentY>0</outTangentY>
+         </key>
+         <key>
+          <input>0.958333</input>
+          <output>0.327155</output>
+          <interpolation>1</interpolation>
+          <inTangentX>0</inTangentX>
+          <inTangentY>0</inTangentY>
+          <outTangentX>0</outTangentX>
+          <outTangentY>0</outTangentY>
+         </key>
+         <key>
+          <input>1</input>
+          <output>0.334386</output>
+          <interpolation>1</interpolation>
+          <inTangentX>0</inTangentX>
+          <inTangentY>0</inTangentY>
+          <outTangentX>0</outTangentX>
+          <outTangentY>0</outTangentY>
+         </key>
+         <key>
+          <input>2</input>
+          <output>0.334386</output>
+          <interpolation>1</interpolation>
+          <inTangentX>0</inTangentX>
+          <inTangentY>0</inTangentY>
+          <outTangentX>0</outTangentX>
+          <outTangentY>0</outTangentY>
+         </key>
+         <key>
+          <input>2.04167</input>
+          <output>0.314849</output>
+          <interpolation>1</interpolation>
+          <inTangentX>0</inTangentX>
+          <inTangentY>0</inTangentY>
+          <outTangentX>0</outTangentX>
+          <outTangentY>0</outTangentY>
+         </key>
+         <key>
+          <input>2.08333</input>
+          <output>0.278566</output>
+          <interpolation>1</interpolation>
+          <inTangentX>0</inTangentX>
+          <inTangentY>0</inTangentY>
+          <outTangentX>0</outTangentX>
+          <outTangentY>0</outTangentY>
+         </key>
+         <key>
+          <input>2.125</input>
+          <output>0.259029</output>
+          <interpolation>1</interpolation>
+          <inTangentX>0</inTangentX>
+          <inTangentY>0</inTangentY>
+          <outTangentX>0</outTangentX>
+          <outTangentY>0</outTangentY>
+         </key>
+         <key>
+          <input>2.5</input>
+          <output>0.259029</output>
           <interpolation>1</interpolation>
           <inTangentX>0</inTangentX>
           <inTangentY>0</inTangentY>
@@ -4389,7 +4399,7 @@
      <visible>0</visible>
      <usematerial>0|85</usematerial>
      <geometry_file>dimensions_mat_NEW_hd_st_9aaac22974c235f3960c2e78235a7779.dat</geometry_file>
-     <localbbox>-1.28355,-0.821877,-0.0633286,9.88177,1.13291,0.084319</localbbox>
+     <localbbox>-1.28355,-0.821875,-0.0633285,9.88177,1.13291,0.0843191</localbbox>
      <localtexbbox>0.000397877,0.000397906,0.751508,0.999602</localtexbbox>
      <localtex2bbox>0.000397877,0.000397906,0.751508,0.999602</localtex2bbox>
      <globalbbextent>0.534608,61.2427,4.52994,0.211149,2.7955,15.9673</globalbbextent>
@@ -4398,7 +4408,7 @@
     <matrix>2.15937e-07 -1.12814e-30 -2.86017 0 1.25022e-07 2.86017 9.43889e-15 0 2.86017 -1.25022e-07 2.15937e-07 0 0.504589 60.7979 16.8261 1</matrix>
    </object>
    <object>
-    <name>21</name>
+    <name>21.001</name>
     <matrix>2.83353e-07 -1.48034e-30 -3.75312 0 1.64054e-07 3.75312 1.23857e-14 0 3.75312 -1.64054e-07 2.83353e-07 0 0.595458 60.3079 -5.018 1</matrix>
    </object>
    <object>
@@ -4407,10 +4417,10 @@
      <visible>0</visible>
      <usematerial>0|85</usematerial>
      <geometry_file>dimensions_mat_NEW_hd_st_0d697453b5fc0ba747f1b6301aab149c.dat</geometry_file>
-     <localbbox>-1.08394,-0.751744,-0.0459109,15.4084,0.732849,0.0335599</localbbox>
+     <localbbox>-1.08394,-0.751743,-0.0459109,15.4084,0.732849,0.0335599</localbbox>
      <localtexbbox>0.000397909,0.000397898,0.751501,0.999602</localtexbbox>
      <localtex2bbox>0.000397909,0.000397898,0.751501,0.999602</localtex2bbox>
-     <globalbbextent>-0.1674,60.2759,-0.0359336,47.9945,4.32033,0.231269</globalbbextent>
+     <globalbbextent>-0.167404,60.2759,-0.0359335,47.9945,4.32033,0.231269</globalbbextent>
     </object>
     <name>90</name>
     <matrix>5.82022 0 0 0 0 5.82022 2.5441e-07 0 0 -2.5441e-07 5.82022 0 -41.8531 60.3309 9.18086e-06 1</matrix>
@@ -4425,10 +4435,10 @@
      <visible>0</visible>
      <usematerial>0|85</usematerial>
      <geometry_file>dimensions_mat_NEW_hd_st_863418c24cd3fdec5970fad61b2ec797.dat</geometry_file>
-     <localbbox>-22.1997,-1.37781,-0.0275343,1.22932,0.41208,0.0344506</localbbox>
+     <localbbox>-22.1997,-1.37781,-0.0275325,1.22932,0.41208,0.0344506</localbbox>
      <localtexbbox>0.218204,0.000397916,0.751371,0.999602</localtexbbox>
      <localtex2bbox>0.218204,0.000397916,0.751371,0.999602</localtex2bbox>
-     <globalbbextent>0.319088,61.7228,12.6759,44.2766,0.117142,3.38256</globalbbextent>
+     <globalbbextent>0.319088,61.7228,12.6759,44.2766,0.117134,3.38256</globalbbextent>
     </object>
     <name>-30</name>
     <matrix>3.77963 0 0 0 0 2.85354e-07 -3.77963 0 0 3.77963 2.85354e-07 0 39.9494 61.7098 10.8509 1</matrix>
@@ -4438,16 +4448,12 @@
     <matrix>3.88006 0 0 0 0 -6.32142e-07 -3.88006 0 0 3.88006 -6.32142e-07 0 -39.029 61.7098 10.6544 1</matrix>
    </object>
    <object>
-    <name>DIMENSION.001</name>
-    <matrix>0.999999 0 0 0 0 -1.62921e-07 -0.999999 0 0 0.999999 -1.62921e-07 0 10.5008 53.7806 3.06408 1</matrix>
-   </object>
-   <object>
     <object>
      <name>Height_dim.001-0</name>
      <visible>0</visible>
      <usematerial>0|85</usematerial>
      <geometry_file>dimensions_mat_NEW_hd_st_4016119a550a9a50e447f6becef6c127.dat</geometry_file>
-     <localbbox>32.8908,-0.883678,-47.1963,44.5834,-0.653472,7.04098</localbbox>
+     <localbbox>32.8908,-0.883678,-47.1963,44.5834,-0.653473,7.04098</localbbox>
      <localtexbbox>0.718204,0.0657927,0.750582,0.999479</localtexbbox>
      <localtex2bbox>-22.1389,-14.7416,24.246,3.91531</localtex2bbox>
      <globalbbextent>49.2378,33.703,3.83266,5.84628,27.1186,0.115104</globalbbextent>
@@ -4456,8 +4462,197 @@
     <matrix>0.999999 0 0 0 0 -1.62921e-07 -0.999999 0 0 0.999999 -1.62921e-07 0 10.5008 53.7806 3.06408 1</matrix>
    </object>
    <object>
-    <name>SCREEN.001</name>
-    <matrix>100 -1.70712e-24 -2.60574e-19 0 -2.60572e-19 -0.342552 -99.9994 0 -8.90892e-22 99.9994 -0.342552 0 35.325 52.5029 4.47552 1</matrix>
+    <name>new_dimensions_empty</name>
+    <matrix>20.1664 0 0 0 0 -3.28553e-06 -20.1664 0 0 20.1664 -3.28553e-06 0 7.10448 56.9122 5.36875 1</matrix>
+    <object>
+     <name>arrow_for_minus_5</name>
+     <matrix>4.95874 0 0 0 0 4.95874 -1.05879e-22 0 0 1.05879e-22 4.95874 0 -0.321592 -0.629454 0.249347 1</matrix>
+    </object>
+    <object>
+     <name>text_for_minus_5</name>
+     <matrix>4.95874 0 0 0 0 4.95874 -1.05879e-22 0 0 1.05879e-22 4.95874 0 -0.330343 -0.508228 0.135761 1</matrix>
+    </object>
+    <object>
+     <name>degree_for_minus_5</name>
+     <matrix>4.95874 0 0 0 0 4.95874 -1.05879e-22 0 0 1.05879e-22 4.95874 0 -0.330231 -0.424398 0.177369 1</matrix>
+    </object>
+    <object>
+     <name>arrow_for_21</name>
+     <matrix>4.95874 0 0 0 0 4.95874 -1.05879e-22 0 0 1.05879e-22 4.95874 0 -0.315313 0.678141 0.248173 1</matrix>
+    </object>
+    <object>
+     <name>degree_for_21</name>
+     <matrix>4.95874 0 0 0 0 4.95874 -1.05879e-22 0 0 1.05879e-22 4.95874 0 -0.325245 0.629292 0.176584 1</matrix>
+    </object>
+    <object>
+     <name>text_for_21</name>
+     <matrix>4.95874 0 0 0 0 4.95874 -1.05879e-22 0 0 1.05879e-22 4.95874 0 -0.325392 0.449139 0.136264 1</matrix>
+    </object>
+    <object>
+     <name>text_for_30</name>
+     <matrix>4.95874 0 0 0 0 4.95874 -1.05879e-22 0 0 1.05879e-22 4.95874 0 1.58441 -0.293743 0.236667 1</matrix>
+    </object>
+    <object>
+     <name>degree_for_30</name>
+     <matrix>4.95874 0 0 0 0 4.95874 -1.05879e-22 0 0 1.05879e-22 4.95874 0 1.4456 -0.33175 0.236463 1</matrix>
+    </object>
+    <object>
+     <name>arrow_for_30</name>
+     <matrix>4.95874 0 0 0 0 4.95874 -1.05879e-22 0 0 1.05879e-22 4.95874 0 1.77591 -0.381436 0.244357 1</matrix>
+    </object>
+    <object>
+     <name>text_for_minus_30</name>
+     <matrix>4.95874 0 0 0 0 4.95874 -1.05879e-22 0 0 1.05879e-22 4.95874 0 -2.24559 -0.29442 0.236736 1</matrix>
+    </object>
+    <object>
+     <name>degree_for_minus_30</name>
+     <matrix>4.95874 0 0 0 0 4.95874 -1.05879e-22 0 0 1.05879e-22 4.95874 0 -2.36634 -0.333006 0.236521 1</matrix>
+    </object>
+    <object>
+     <name>arrow_for_minus_30</name>
+     <matrix>4.95874 0 0 0 0 4.95874 -1.05879e-22 0 0 1.05879e-22 4.95874 0 -2.45192 -0.387137 0.24419 1</matrix>
+    </object>
+    <object>
+     <name>arrow_for_minus_90</name>
+     <matrix>4.95874 0 0 0 0 4.95874 -1.05879e-22 0 0 1.05879e-22 4.95874 0 1.91266 0.256536 0.196874 1</matrix>
+    </object>
+    <object>
+     <name>text_for_minus_90</name>
+     <matrix>4.95874 0 0 0 0 4.95874 -1.05879e-22 0 0 1.05879e-22 4.95874 0 1.65903 0.270779 0.105367 1</matrix>
+    </object>
+    <object>
+     <name>degree_for_minus_90</name>
+     <matrix>4.95874 0 0 0 0 4.95874 -1.05879e-22 0 0 1.05879e-22 4.95874 0 1.811 0.271092 0.143915 1</matrix>
+    </object>
+    <object>
+     <name>arrow_for_90</name>
+     <matrix>4.95874 0 0 0 0 4.95874 -1.05879e-22 0 0 1.05879e-22 4.95874 0 -2.64018 0.256537 0.197275 1</matrix>
+    </object>
+    <object>
+     <name>degree_for_90</name>
+     <matrix>4.95874 0 0 0 0 4.95874 -1.05879e-22 0 0 1.05879e-22 4.95874 0 -2.2238 0.271082 0.149356 1</matrix>
+    </object>
+    <object>
+     <name>text_for_90</name>
+     <matrix>4.95874 0 0 0 0 4.95874 -1.05879e-22 0 0 1.05879e-22 4.95874 0 -2.40142 0.270767 0.105291 1</matrix>
+    </object>
+    <object>
+     <name>top_arrow_for_150</name>
+     <matrix>4.95874 0 0 0 0 4.95874 -1.05879e-22 0 0 1.05879e-22 4.95874 0 1.99954 0.0773907 0.0469756 1</matrix>
+    </object>
+    <object>
+     <name>text_for_150</name>
+     <matrix>4.95874 0 0 0 0 4.95874 -1.05879e-22 0 0 1.05879e-22 4.95874 0 2.08432 0.0760843 -1.16224 1</matrix>
+    </object>
+    <object>
+     <name>bottom_arrow_for_150</name>
+     <matrix>4.95874 0 0 0 0 4.95874 -1.05879e-22 0 0 1.05879e-22 4.95874 0 2.00488 0.0767307 -2.34125 1</matrix>
+    </object>
+   </object>
+   <object>
+    <name>bottom_arrow_150mm</name>
+    <object>
+     <name>bottom_arrow_150mm-0</name>
+     <usematerial>0|85</usematerial>
+     <geometry_file>bottom_arrow_150mm-0.dat</geometry_file>
+     <localbbox>-0.00886384,-0.00886384,0,0.00886384,0.00886384,0</localbbox>
+     <amboccchannel>0</amboccchannel>
+     <localtexbbox>0,0,1,1</localtexbbox>
+     <localtex2bbox>0,0,1,1</localtex2bbox>
+     <globalbbextent>40.4888,40.257,3.82238,0.886383,0.886383,0</globalbbextent>
+    </object>
+    <matrix>100 0 0 0 0 100 4.37114e-06 0 0 -4.37114e-06 100 0 40.4888 40.257 3.82238 1</matrix>
+    <visible>0</visible>
+   </object>
+   <object>
+    <name>text_minus_90</name>
+    <object>
+     <name>text_minus_90-0</name>
+     <usematerial>0|85</usematerial>
+     <geometry_file>text_minus_90-0.dat</geometry_file>
+     <localbbox>-0.00886384,-0.00886384,0,0.00886384,0.00886384,0</localbbox>
+     <amboccchannel>0</amboccchannel>
+     <localtexbbox>0,0,1,1</localtexbbox>
+     <localtex2bbox>0,0,1,1</localtex2bbox>
+     <globalbbextent>40.7877,60.4875,0.00174147,0.886383,0.886383,3.87663e-08</globalbbextent>
+    </object>
+    <matrix>100 0 0 0 0 100 4.37114e-06 0 0 -4.37114e-06 100 0 40.7877 60.4875 0.00174147 1</matrix>
+    <visible>0</visible>
+   </object>
+   <object>
+    <name>text_90</name>
+    <object>
+     <name>text_90-0</name>
+     <usematerial>0|85</usematerial>
+     <geometry_file>text_90-0.dat</geometry_file>
+     <localbbox>-0.00886384,-0.00886384,0,0.00886384,0.00886384,0</localbbox>
+     <amboccchannel>0</amboccchannel>
+     <localtexbbox>0,0,1,1</localtexbbox>
+     <localtex2bbox>0,0,1,1</localtex2bbox>
+     <globalbbextent>-46.8604,60.5262,0.00187649,0.886383,0.886383,3.87663e-08</globalbbextent>
+    </object>
+    <matrix>100 0 0 0 0 100 4.37114e-06 0 0 -4.37114e-06 100 0 -46.8604 60.5262 0.00187649 1</matrix>
+    <visible>0</visible>
+   </object>
+   <object>
+    <name>text_minus_5</name>
+    <object>
+     <name>text_minus_5-0</name>
+     <usematerial>0|85</usematerial>
+     <geometry_file>text_minus_5-0.dat</geometry_file>
+     <localbbox>-0.00886384,-0.00886384,0,0.00886384,0.00886384,0</localbbox>
+     <amboccchannel>0</amboccchannel>
+     <localtexbbox>0,0,1,1</localtexbbox>
+     <localtex2bbox>0,0,1,1</localtex2bbox>
+     <globalbbextent>35.8192,57.3393,13.7149,0,0.886383,0.886384</globalbbextent>
+    </object>
+    <matrix>7.54979e-06 -3.9443e-29 -100 0 4.37114e-06 100 3.30012e-13 0 100 -4.37114e-06 7.54979e-06 0 35.8192 57.3393 13.7149 1</matrix>
+    <visible>0</visible>
+   </object>
+   <object>
+    <name>text_21</name>
+    <object>
+     <name>text_21-0</name>
+     <usematerial>0|85</usematerial>
+     <geometry_file>text_21-0.dat</geometry_file>
+     <localbbox>-0.00886384,-0.00886384,0,0.00886384,0.00886384,0</localbbox>
+     <amboccchannel>0</amboccchannel>
+     <localtexbbox>0,0,1,1</localtexbbox>
+     <localtex2bbox>0,0,1,1</localtex2bbox>
+     <globalbbextent>35.9282,57.3393,0.290449,0,0.886383,0.886384</globalbbextent>
+    </object>
+    <matrix>7.54979e-06 -3.9443e-29 -100 0 4.37114e-06 100 3.30012e-13 0 100 -4.37114e-06 7.54979e-06 0 35.9282 57.3393 0.290449 1</matrix>
+    <visible>0</visible>
+   </object>
+   <object>
+    <name>text_30</name>
+    <object>
+     <name>text_30-0</name>
+     <usematerial>0|85</usematerial>
+     <geometry_file>text_30-0.dat</geometry_file>
+     <localbbox>-0.00886384,-0.00886385,-2.88821e-09,0.00886384,0.00886385,2.88821e-09</localbbox>
+     <amboccchannel>0</amboccchannel>
+     <localtexbbox>0,0,1,1</localtexbbox>
+     <localtex2bbox>0,0,1,1</localtex2bbox>
+     <globalbbextent>42.1525,61.7352,12.1375,0.886383,0,0.886385</globalbbextent>
+    </object>
+    <matrix>-100 -3.89414e-05 8.74228e-06 0 8.74227e-06 1.62921e-05 100 0 -3.89414e-05 100 -1.62921e-05 0 42.1525 61.7352 12.1375 1</matrix>
+    <visible>0</visible>
+   </object>
+   <object>
+    <name>text_minus_30</name>
+    <object>
+     <name>text_minus_30-0</name>
+     <usematerial>0|85</usematerial>
+     <geometry_file>text_minus_30-0.dat</geometry_file>
+     <localbbox>-0.00886384,-0.00886385,-2.88821e-09,0.00886384,0.00886385,2.88821e-09</localbbox>
+     <amboccchannel>0</amboccchannel>
+     <localtexbbox>0,0,1,1</localtexbbox>
+     <localtex2bbox>0,0,1,1</localtex2bbox>
+     <globalbbextent>-38.5647,61.735,12.1888,0.886383,0,0.886385</globalbbextent>
+    </object>
+    <matrix>-100 -3.89414e-05 8.74228e-06 0 8.74227e-06 1.62921e-05 100 0 -3.89414e-05 100 -1.62921e-05 0 -38.5647 61.735 12.1888 1</matrix>
+    <visible>0</visible>
    </object>
   </object>
   <camera>

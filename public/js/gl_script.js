@@ -6,6 +6,8 @@ var nozzleImg = null;
 var iMacZoom = null;
 var scene = null;
 var requireCalloutBoxTime;
+var hotspotsList = null;
+var clearAnimHotspot;
 window.getcurrentwidth = window.innerWidth;
 var hasCalloutText = false;
 var popupTimeoutRef;
@@ -18,6 +20,7 @@ window.mobForDesktop = (navigator.userAgent.indexOf("iPhone") != -1) || ((naviga
 
 window.isipad = navigator.userAgent.match(/Mac/) && navigator.maxTouchPoints && navigator.maxTouchPoints > 2 && (navigator.userAgent.indexOf("iPhone") == -1);
 
+// var iOSAgent = window.navigator.userAgent.match(/iPhone|iPod|iPad/);
 window.navLimits = {};
 window.selectedButton = "";
 window.checkedButton = "";
@@ -55,6 +58,7 @@ function InfinityRTStart(fnAllGeometryComplete) {
    } else {
       var urlDataPath = "./model_gl/";
    }
+   hotspotsList = new infinityrt_hotspotslist("hotspotsList");
 
    timeStart = new Date().getTime();
    touch = new Vector3();
@@ -122,9 +126,9 @@ function InfinityRTStart(fnAllGeometryComplete) {
                document.getElementById("mainload").style.display = "block";
             }
             if(mob){
-               scene.gotoPosInTime(0.453791, 0.000007, 1.337677, 27.456755, 333.197235,0,undefined,undefined,{ zang: -0.001 });
+               scene.gotoPosInTime(0.453800, 0.000046, 1.337677, 27.456755, 333.197235,0,undefined,undefined,undefined);
             } else {
-               scene.gotoPosInTime(0.453801, -0.000027, -1.847099, 20.903442, 257.377136,0,undefined,undefined,{ zang: -0.023291 });
+               scene.gotoPosInTime(0.453803, 0.000020, -1.847099, 20.903442, 257.377136,0,undefined,undefined,undefined);
             }
 
             
@@ -138,6 +142,8 @@ function InfinityRTStart(fnAllGeometryComplete) {
             if (!window.mob && !isMac) {
                addMouseListeners(ui);
             }
+            let calloutboxWrapper = document.getElementById('calloutbox_wrapper');
+            addMouseListeners(calloutboxWrapper);
             addMouseListeners(calloutcanvas);
             window.addEventListener("keypress",keyPress,false);
          }
@@ -204,7 +210,7 @@ function exploreFun() {
    //    document.getElementById('mainHeadingContainer').style.display = 'block';
    // }
    if (document.getElementById("root")) {
-      document.getElementById("root").style.zIndex = "1";
+      document.getElementById("root").style.zIndex = "2";
       document.getElementById("root").style.opacity = "1";
       document.getElementById("root").setAttribute("aria-hidden", "false");
    }
@@ -317,7 +323,16 @@ const handleNavigation = () => {
    // scene._nav.SetNavLimits(navLimits);
    window.updateSlider();
 };
-
+function getHotspotDetails(name) {
+   return index = hotspotsList.hslist.findIndex(element => element.hsname == name);
+ 
+ }
+ 
+ function updatePopupPosition(name, x, y) {
+   var popup = getHotspotDetails(name);
+   hotspotsList.hslist[popup].xOffset = x;
+   hotspotsList.hslist[popup].yOffset = y;
+ }
 function onInfinityRTReady() {
    gpTime = true;
 
@@ -387,7 +402,9 @@ function onInfinityRTReady() {
    $("#calloutcanvas",window.document).css("display","block");
    document.getElementById("exploreButtton").disabled = false;
    document.getElementById("exploreButtton").style.backgroundColor = "#0076CE";
-   $("#btnBackground",window.document).css("display","block");
+   $("#btnBackground",window.document).css("display","block");       
+        document.getElementById('calloutbox_wrapper').style.display = 'block';   
+
    if (
       $("#btnXR").css("display") == "none" ||
       $("#btnXR-iphone").css("display") == "none"
@@ -408,6 +425,7 @@ function onInfinityRTReady() {
    if (time < 60000) {
       RT_RecordTiming("Load", time, window.ProjectTitle);
    }
+   hotspotsList.addHotspotsFromDOM("tempHotspot");
 
    checkForXR({
       startAR: function () {
@@ -526,6 +544,12 @@ function frameUpdateForScene(scene) {
        }, scene.backoff);
        if (calloutObj != null && drawHotspotCircle)hotspotDrawonCanvas(calloutObj,1);
        if (calloutObj != null && hasCalloutText) if (!window.isClear) drawCallout();
+         if (scene._prepared) {
+      if (hotspotsList !== null && hotspotsList.hslist.length > 0) {
+         // console.log("hotspot list is not empty");
+         hotspotsList.handleHotspots(scene);
+      }
+   }
 }
 
 if (!navigator.userAgent.match(/Android/)) {
@@ -554,6 +578,8 @@ function resizeCanvasOnload() {
 }
 
 function resizeCanvas() {
+   let calloutboxWrapper = document.getElementById('calloutbox_wrapper');
+   let calloutboxWrapperLeft = 0;
    var size = scene.get3DCanvasSize(
       "infinityrt-canvas",
       window.innerWidth,
@@ -610,7 +636,7 @@ function resizeCanvas() {
             calloutcanvas.width = canvas.width = w;
             calloutcanvas.height = canvas.height = h;
          } else {
-            document.getElementById("root").style.zIndex = "1";
+            document.getElementById("root").style.zIndex = "2";
             document.getElementById("infinityrt-canvas").style.opacity = "1";
             document.getElementById("calloutcanvas").style.opacity = "1";
             document.getElementById("root").style.opacity = "1";
@@ -756,7 +782,7 @@ function resizeCanvas() {
                }
             }
 
-            leftMenuWidth = window.mainMenuRef.offsetWidth;
+            calloutboxWrapperLeft = leftMenuWidth = window.mainMenuRef.offsetWidth;
             // calloutcanvas.width = canvas.width = size.width - leftMenuWidth;
             calloutcanvas.width = canvas.width =
                size.width - leftMenuWidth * window.devicePixelRatio;
@@ -774,6 +800,7 @@ function resizeCanvas() {
             }
          } else {
             // console.log("first");
+            
             let currentActiveMenu = document.getElementById(
                window.currentMenuActiveId
             );
@@ -883,7 +910,7 @@ function resizeCanvas() {
 
             document.getElementById("infinityrt-canvas").style.marginLeft = "0";
             document.getElementById("calloutcanvas").style.marginLeft = "0";
-            document.getElementById("root").style.zIndex = "1";
+            document.getElementById("root").style.zIndex = "2";
             document.getElementById("footerControls").style.zIndex = "0";
             document.getElementById("footerControls").style.opacity = "0";
             document.getElementById("container").style.bottom = "100vh";
@@ -911,7 +938,7 @@ function resizeCanvas() {
 
             document.getElementById("popupContainer").style.display = "none";
          } else {
-            leftMenuWidth = window.mainMenuRef.offsetWidth;
+            calloutboxWrapperLeft = leftMenuWidth = window.mainMenuRef.offsetWidth;
             calloutcanvas.width = canvas.width = size.width - (leftMenuWidth * window.devicePixelRatio);
             calloutcanvas.height = canvas.height = size.height;
 
@@ -982,6 +1009,17 @@ function resizeCanvas() {
       "-ms-transform-origin": "0% 0%",
    });
 
+   calloutboxWrapper.style.width = (canvas.width*dprccs)+'px';
+   calloutboxWrapper.style.height = (canvas.height*dprccs)+'px';
+   calloutboxWrapper.style.marginLeft = calloutboxWrapperLeft + "px";
+let bodyTag = document.getElementsByTagName("BODY")[0];
+   // if(mob){
+      
+   //    bodyTag.classList.add('mobile');
+   // } else {
+   //    bodyTag.classList.remove('mobile');
+   // }
+
    if (window.innerWidth < 935) {
       window.checkWindowSize();
       window.mob = true;
@@ -989,6 +1027,8 @@ function resizeCanvas() {
       window.checkWindowSize();
       window.mob = false;
    }
+   window.getcurrentwidth = window.innerWidth;
+
 }
 
 function keyPress(ev) {
@@ -1019,7 +1059,7 @@ function mouseDown(ev) {
    // console.log("check")
 
    if (isMac) {
-      if (ev.srcElement.id != "calloutcanvas") return;
+      if (ev.srcElement.id != "calloutcanvas" && ev.target.id !== 'calloutbox_wrapper') return;
    } else {
       for (i in ev.path) {
          if (ev.path[i].id == "mainMenu" || ev.path[i].id == "footerControls")
@@ -1028,7 +1068,7 @@ function mouseDown(ev) {
       }
    }
 
-   if (ev.target.id !== "infinityrt-canvas" && ev.target.id !== "calloutcanvas")
+   if (ev.target.id !== "infinityrt-canvas" && ev.target.id !== "calloutcanvas" && ev.target.id !== 'calloutbox_wrapper')
       return;
 
    window.hidePopUp();
@@ -1135,7 +1175,7 @@ function mouseWheel(ev) {
    ev.returnValue = false; /* IE7, IE8 */
    // var delta = -ev.deltaY;
    var deltaScene = delta * 4.3;
-   if (ev.target.id !== "infinityrt-canvas" && ev.target.id !== "calloutcanvas")
+   if (ev.target.id !== "infinityrt-canvas" && ev.target.id !== "calloutcanvas" && ev.target.id !== 'calloutbox_wrapper')
       return;
 
    if (s._nav.NavChangeDolly(deltaScene,true)) {
@@ -1726,6 +1766,14 @@ window.addEventListener("DOMContentLoaded",function () {
 });
 
 window.addEventListener("DOMContentLoaded",function () {
+   if (mob && !isipad) document.body.classList.add('mobview');
+   // if(iOSAgent[0] === 'iPhone') { 
+   //    alert("iPhone detected");     
+   // }
+   // if(mob && !iOSAgent) alert("android detected");
+   // else if (isipad && window.innerWidth < window.innerHeight) document.body.classList.add('ipadPortraitview');
+   // else if (isipad && window.innerWidth > window.innerHeight) document.body.classList.add('ipadLandscapeview');
+
    if (document.getElementById("close")) {
       document.getElementById("close").addEventListener("click",function () {
          this.parentElement.classList.remove("active");
@@ -1773,6 +1821,7 @@ window.hidePopUp = () => {
    scene.groupApplyState("Height_DIM_OFF")
    scene.groupApplyState("Tilt_DIM_OFF")
 
+   hideDimensions();
    var allPopup = document.querySelector(".popup.active");
    if (allPopup != null) {
       allPopup.classList.remove("active");
@@ -2174,6 +2223,9 @@ clearTimeout(window.pivotdimtime);
 clearTimeout(window.swiveldimtime);
 clearTimeout(window.tiltdimtime);
 clearTimeout(window.heightdimtime);
+clearTimeout(window.clearAnimHotspot);
+hideDimensions();
+   window.calloutPositionReset();
    document.getElementById("calloutcanvas").style.opacity = "";
    if (menu_object == undefined) {
       return false;
@@ -2234,6 +2286,88 @@ clearTimeout(window.heightdimtime);
 
          AnimComplated = true;
       });
+   if (menu_object.type == "adjustability") {
+      if (window.currID == "height") {
+         window.hotspotsList.setHotspotsActive([
+            { hsname: "top_arrow_popup", isactive: true }
+         ]);
+            const hotspotsDivs = document.querySelector("#top_arrow_popup");
+               // console.log(hotspotsDivs);
+               clearAnimHotspot = setTimeout(() => {
+                  hotspotsDivs.classList.add('active');
+               }, 1000);
+      }
+      if (window.currID == "pivot") {
+         window.hotspotsList.setHotspotsActive([
+            { hsname: "pivot_popup", isactive: true },
+            { hsname: "pivotLeft_arrow_popup", isactive: true }
+
+         ]);
+         const hotspotsDivs = document.querySelectorAll("#pivotLeft_arrow_popup, #pivot_popup");
+               clearAnimHotspot = setTimeout(() => {
+                   hotspotsDivs.forEach(hotspot => {
+                  hotspot.classList.add('active');
+                   });
+               }, 1000);
+      }
+      if (window.currID == "swivel") {
+         window.hotspotsList.setHotspotsActive([
+            { hsname: "swivelLeft_popup", isactive: true },
+            { hsname: "swivelRight_popup", isactive: true }
+
+         ]);
+               const hotspotsDivs = document.querySelectorAll("#swivelLeft_popup, #swivelRight_popup");
+               clearAnimHotspot = setTimeout(() => {
+                   hotspotsDivs.forEach(hotspot => {
+                  hotspot.classList.add('active');
+                   });
+               }, 1000);
+      }
+      if (window.currID == "tilt") {
+         window.hotspotsList.setHotspotsActive([
+            { hsname: "tiltLeft_popup", isactive: true },
+            { hsname: "tiltRight_popup", isactive: true }
+
+         ]);
+          const hotspotsDivs = document.querySelectorAll("#tiltLeft_popup, #tiltRight_popup");
+               clearAnimHotspot = setTimeout(() => {
+                   hotspotsDivs.forEach(hotspot => {
+                  hotspot.classList.add('active');
+                   });
+               }, 1000);
+      }
+   } else {
+      
+      // Remove active class from all callout boxes
+      window.hotspotsList.setHotspotsActive([
+         { hsname: "top_arrow_popup", isactive: false },
+         { hsname: "pivot_arrow", isactive: false },
+         { hsname: "pivotLeft_arrow_popup", isactive: false },
+         { hsname: "swivelLeft_popup", isactive: false },
+         { hsname: "swivelRight_popup", isactive: false },
+         { hsname: "tiltLeft_popup", isactive: false },
+         { hsname: "tiltRight_popup", isactive: false }
+      ])
+   }
+   // if (menu_object.type == "adjustability") {
+   //    let activeHotspots = document.querySelectorAll('.calloutbox.active');
+   //    // console.log(activeHotspots);
+   //    let activeHotspotsArr = [...activeHotspots];
+   //    activeHotspotsArr.forEach(hotspot => {
+   //       hotspot.classList.remove('active');
+   //    });
+
+   //    let hotspotsDivs = document.querySelectorAll('.hsParentType_' + menu_object.type);
+   //    let hotspotsDivsArr = [...hotspotsDivs];
+   //    // console.log(hotspotsDivs);
+   //    setTimeout(() => {
+   //       hotspotsDivsArr.forEach(hotspot => {
+   //          hotspot.classList.add('active');
+
+
+   //          // console.log(hotspotsDivsArr);
+   //       });
+   //    }, 1600);
 
    window.RT_RecordEvent(
       window.selectedButtonType.split("accordion_")[1],
@@ -2407,4 +2541,17 @@ document.addEventListener("mousemove",function (event) {
 //This function is called to close the error message in mobile
 function arerrorContentClose() {
    if (document.getElementById("arnotsupport") != null) document.getElementById("arnotsupport").style.display = 'none';
+}
+function calloutPositionReset() {
+   hotspotsList.hslist = [];
+   hotspotsList.addHotspotsFromDOM("tempHotspot");
+}
+function hideDimensions() {
+  let activeHotspots = document.querySelectorAll('.calloutbox.active');
+      // console.log(activeHotspots);
+      let activeHotspotsArr = [...activeHotspots];
+      activeHotspotsArr.forEach(hotspot => {
+         hotspot.classList.remove('active');
+      });
+
 }

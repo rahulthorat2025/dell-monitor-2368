@@ -1081,7 +1081,9 @@ input:checked+.slider:before {
   #howToUseMob {
     display: none;
   }
-
+ /* #swivelRight_popup{
+      left: 8.3033% !important;
+ } */
   #root,
   #infinityrt-canvas,
   #calloutcanvas,
@@ -1691,4 +1693,358 @@ input:checked+.slider:before {
 }
 .none{
   list-style-type: none;
+}
+
+/* start css for the hotspot */
+.hotspots {
+  width: 15px;
+  height: 15px;
+  position: absolute;
+  border-radius: 50%;
+  cursor: pointer;
+  border: 2px solid transparent;
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+}
+.hotspots span > span {
+  margin-top: -11px !important;
+  margin-left: -11px !important;
+}
+.collapsible {
+  background-color: #777;
+  color: white;
+  cursor: pointer;
+  padding: 18px;
+  width: 100%;
+  border: none;
+  text-align: left;
+  outline: none;
+  font-size: 15px;
+}
+.calloutbox.active {
+  display: block;
+    /* background: red; */
+}
+.popupbox {
+  position: absolute;
+  z-index: 5;
+  max-width: 320px;
+  width: fit-content;
+  padding: 0;
+  border-width: 0px;
+}
+.calloutbox {
+  position: absolute;
+  z-index: 1;
+  max-width: 385px;
+  width: -moz-fit-content;
+  width: fit-content;
+  /* padding: 12px 0 0; */
+  box-sizing: border-box;
+  /* border-image: linear-gradient(#0b1019, #0b1019) 30; 
+  border-width: 1px; */
+  border-style: solid;
+  display: none;
+}
+/* HOTSPOT ANIMATION CSS */ 
+.hotspots {
+  width: 28px;
+  height: 28px;
+  position: absolute;
+  border-radius: 50%;
+  border: 2px solid transparent;
+  display: block;
+  align-items: center;
+  cursor: auto;
+}
+.hotspots.currentActiveHotspot{
+  display: none;
+}
+.hotspots span > span{
+  margin-top: -14px !important;
+  margin-left: -14px !important;
+}
+.hotspots span > span > span{
+  margin-top: -14px !important;
+  margin-left: -14px !important;
+}
+.hotspots #viewcontent:before {
+content: unset !important;
+}
+#hotspot_circle p{
+  position: absolute;
+  z-index: 1;
+  color: #fff;
+  margin: 0;
+  outline: 1px solid #fff;
+  display: flex;
+  border-radius: 50%;
+  width: 21px;
+  height: 22px;
+  box-sizing: border-box;
+  font-size: 15px;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  justify-content: center;
+  align-items: center;
+}
+.popup  img{
+  position: absolute;
+  right: 10px;
+  top: 10px;
+  cursor:pointer
+}
+#amd_logo{
+  position: absolute;
+  bottom: 40px;
+  right: 40px;
+}
+#howToUseMob #amdLogo{
+  width: 50px;
+  height: auto;
+  position: absolute;
+  right: 11%;
+  top: 50%;
+  transform: translateY(-50%);
+  pointer-events: none;
+}
+
+#calloutbox_wrapper{
+  position: absolute;
+  pointer-events: none;
+}
+
+.mobile #tiltLeft_popup{
+  margin-left: -30px;
+  transform-origin: center center;
+  transform: scale(0.8);
+}
+.mobile #tiltRight_popup{
+  transform-origin: center center;
+  transform: scale(0.8);
+}
+.selected .hotspots {
+  display: none !important;
+}
+.dimensionText {
+  display: flex;
+    font-size: 16px;
+    justify-content: flex-start;
+    align-items: center;
+        margin: 30px 0;
+
+}
+#pivot_popup img {
+    margin-left: 17px;
+}
+#pivot_popup .dimensionText {
+    margin: -19px 0 0px 0;
+}
+#pivotLeft_arrow_popup .dimensionText {
+       margin: -20px 0px 0 20px;
+}
+#swivelLeft_popup img {
+      margin-left: 17px;
+}
+#swivelLeft_popup .dimensionText {
+      margin: -20px 0 0 0;
+}
+#swivelRight_popup .dimensionText {
+      margin: -22px 0px 0 20px;
+}
+#tiltLeft_popup .dimensionText {
+      margin: -12px 0px 0 22px;
+          /* margin: 0; */
+}
+#tiltRight_popup .dimensionText {
+    margin: -11px 0px 0 0px;
+        /* margin: 0; */
+}
+.calloutbox.none {
+  visibility: hidden;
+}
+#tiltLeft_popup img {
+    transform: scaleX(-1) rotate(30deg);
+}
+#tiltRight_popup img {
+    transform: rotate(30deg);
+        margin-left: 15px;
+}
+#top_arrow_popup #dimensionsWrapper{
+  text-align: center;
+}
+@media screen and (min-width: 3560px) and (max-width: 3850px) and (max-height: 2161px){
+  #tiltRight_popup{
+    margin-left: 55px;
+  }
+  #swivelRight_popup{
+    margin-left: 60px;
+  }
+  #pivotLeft_arrow_popup{
+    margin-left: 65px;
+  }
+  #top_arrow_popup{
+    margin-top: 80px;
+  }
+}
+@media screen and (min-width: 2550px) and (max-width: 3550px) and (max-height: 1600px){
+  #tiltRight_popup{
+    margin-left: 20px;
+  }
+  #swivelRight_popup{
+    margin-left: 33px;
+  }
+  #pivotLeft_arrow_popup{
+    margin-left: 35px;
+  }
+  #top_arrow_popup{
+    margin-top: 60px;
+  }
+}
+@media screen and (min-width: 2550px) and (max-width: 3550px) and (max-height: 1440px){
+  #tiltRight_popup{
+    margin-left: 15px;
+  }
+  #swivelRight_popup{
+    margin-left: 25px;
+  }
+  #pivotLeft_arrow_popup{
+    margin-left: 25px;
+  }
+}
+@media screen and (min-width: 1282px) and (max-width: 1450px){
+  #tiltLeft_popup{
+    margin-left: -13px;
+  }
+  #swivelRight_popup{
+    margin-left: -15px;
+  }
+  #pivotLeft_arrow_popup{
+    margin-left: -18px;
+  }
+  #top_arrow_popup{
+       margin-top: -17px;
+  }
+}
+@media screen and (min-width: 991px) and (max-width: 1281px){
+  .dimensionText {
+    font-size: 13px;
+  }
+#top_arrow_popup .dimensionText {
+    margin: 10px 0;
+  }
+ #tiltRight_popup{
+margin-left: 5px;
+    margin-top: -20px;
+ }
+  #tiltLeft_popup{
+    margin-top: -20px;
+    margin-left: -17px;
+ }
+ #swivelRight_popup {
+        margin-left: -21px;
+        margin-top: -37px;
+  }
+  #swivelLeft_popup {
+        margin-top: -35px;
+        margin-left: -4px;
+    }
+    #pivot_popup img, #swivelLeft_popup img {
+    margin-left: 13px;
+}
+#tiltRight_popup img {
+    margin-left: 10px;
+}
+#pivotLeft_arrow_popup{
+    /* margin: -30px 0 0 -30px; */
+            margin: -30px 0 0 -5px;
+}
+#pivot_popup{
+      margin: -30px 0 0 0;
+}
+#top_arrow_popup{
+      margin-top: -10px;
+}
+}
+@media screen and (min-width: 991px) and (max-width: 1281px) and (max-height: 750px){
+  .dimensionText {
+    font-size: 13px;
+  }
+#top_arrow_popup .dimensionText {
+    margin: 10px 0;
+  }
+ #tiltRight_popup{
+margin-left: 5px;
+    margin-top: -20px;
+ }
+  #tiltLeft_popup{
+    margin-top: -20px;
+    margin-left: -23px;
+ }
+ #swivelRight_popup {
+        margin-left: -29px;
+        margin-top: -37px;
+  }
+  #swivelLeft_popup {
+        margin-top: -35px;
+        margin-left: -4px;
+    }
+    #pivot_popup img, #swivelLeft_popup img {
+    margin-left: 13px;
+}
+#tiltRight_popup img {
+    margin-left: 10px;
+}
+#pivotLeft_arrow_popup{
+    /* margin: -30px 0 0 -30px; */
+            margin: -30px 0 0 -18px;
+}
+#pivot_popup{
+      margin: -30px 0 0 0;
+}
+#top_arrow_popup{
+      margin-top: -10px;
+}
+}
+@media screen and (max-width: 990px){
+  .dimensionText {
+    font-size: 13px;
+  }
+#top_arrow_popup .dimensionText {
+    margin: 10px 0;
+  }
+ #tiltRight_popup{
+margin-left: 5px;
+    margin-top: -20px;
+ }
+  #tiltLeft_popup{
+    margin-top: -20px;
+    margin-left: -30px;
+ }
+ #swivelRight_popup {
+        margin-left: -25px;
+        margin-top: -37px;
+  }
+  #swivelLeft_popup {
+        margin-top: -35px;
+        margin-left: -15px;
+    }
+    #pivot_popup img, #swivelLeft_popup img {
+    margin-left: 13px;
+}
+#tiltRight_popup img {
+    margin-left: 10px;
+}
+#pivotLeft_arrow_popup{
+    margin: -30px 0 0 -30px;
+            /* margin: -30px 0 0 -15px; */
+}
+#pivot_popup{
+      margin: -30px 0 0 0;
+}
+#top_arrow_popup{
+      margin-top: -30px;
+}
 }

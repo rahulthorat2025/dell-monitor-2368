@@ -230,7 +230,7 @@ function Height_seq() {
     scene._nav.SetLimits(undefined,undefined,undefined,undefined,30,95,20,(-20),44,(-10),undefined,undefined,undefined,0.3,0);
   } else if (isMac) {
     scene.addSequenceWaitValue(0);
-    scene.gotoUINamedPosInTime("Render_Cam_Front_Height_F01_Mob", (checkAnimStatus(1200)), undefined , slowInOut);
+    scene.gotoUINamedPosInTime("Render_Cam_Front_Height_F01", (checkAnimStatus(1200)), undefined , slowInOut);
     scene._nav.SetLimits(undefined,undefined,undefined,undefined,30,95,20,(-20),44,(-10),undefined,undefined,undefined,0.3,0);
   } else {
     scene.addSequenceWaitValue(0);
@@ -242,7 +242,7 @@ function Height_seq() {
   scene.animPlayInTime("HEIGHT",20,2300, function(){}); scene.clearRefine();
 
   scene.addSequenceWaitValue(1);
-  scene.groupApplyState("height_dim_on",{"seq":true});
+  // scene.groupApplyState("height_dim_on",{"seq":true});
 
   },1300);
   scene.addSequenceWaitValue(1);
@@ -460,7 +460,7 @@ function Pivot_seq() {
   }
   pivotdimtime = setTimeout(() =>{;
   scene.addSequenceWaitValue(1);
-  scene.groupApplyState("pivot_dim_on",{"seq":true});
+  // scene.groupApplyState("pivot_dim_on",{"seq":true});
 
   scene.addSequenceWaitValue(1);
   scene.animPlayInTime("HEIGHT",5,1800, function(){  scene.addSequenceWaitValue(1);
@@ -614,7 +614,7 @@ function Tilt_seq() {
   }
   tiltdimtime = setTimeout(() =>{;
   scene.addSequenceWaitValue(1);
-  scene.groupApplyState("tilt_dim_on",{"seq":true});
+  // scene.groupApplyState("tilt_dim_on",{"seq":true});
 
   scene.addSequenceWaitValue(1);
   scene.animPlayInTime("TILT_ANIM",20,1500, function(){}); scene.clearRefine();
@@ -710,7 +710,7 @@ function Swivel_seq() {
     scene._nav.SetLimits(undefined,undefined,undefined,undefined,30,95,20,(-20),34,(-10),undefined,undefined,undefined,0.6,0);
   } else if (isMac) {
     scene.addSequenceWaitValue(0);
-    scene.gotoUINamedPosInTime("Render_Cam_F01_Top_Mob", (checkAnimStatus(1200)), undefined , slowInOut);
+    scene.gotoUINamedPosInTime("Render_Cam_F01_Top", (checkAnimStatus(1200)), undefined , slowInOut);
     scene._nav.SetLimits(undefined,undefined,undefined,undefined,30,95,20,(-20),34,(-10),undefined,undefined,undefined,0.6,0);
   } else {
     scene.addSequenceWaitValue(0);
@@ -719,7 +719,7 @@ function Swivel_seq() {
   }
   swiveldimtime = setTimeout(() =>{;
   scene.addSequenceWaitValue(1);
-  scene.groupApplyState("swivel_dim_on",{"seq":true});
+  // scene.groupApplyState("swivel_dim_on",{"seq":true});
 
   scene.addSequenceWaitValue(1);
   scene.animPlayInTime("SWIVEL_ANIMATION",22,2000, function(){}); scene.clearRefine();
